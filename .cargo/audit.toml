@@ -1,0 +1,13 @@
+# cargo-audit configuration: https://docs.rs/cargo-audit
+# Also read by the "Security audit" workflow (rustsec/audit-check).
+
+[advisories]
+ignore = [
+    # curve25519-dalek AVX-512 scalar multiplication bug. The 5.x copy (via
+    # x25519-dalek) is patched; the 4.1.3 copy comes from crypto_box 0.9 and
+    # has no fixed release on the 4.x line. On 4.x the AVX-512 backend is only
+    # selected when built with a nightly compiler, and our builds use stable
+    # with no target-cpu flags, so the affected code is never compiled in.
+    # Remove once crypto_box 0.10 (curve25519-dalek 5.x) is released.
+    "RUSTSEC-2026-0620",
+]
