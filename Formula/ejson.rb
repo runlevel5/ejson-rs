@@ -3,28 +3,28 @@
 class Ejson < Formula
   desc "Manage encrypted secrets using public key encryption"
   homepage "https://github.com/runlevel5/ejson-rs"
-  version "2.0.0"
+  version "2.1.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/runlevel5/ejson-rs/releases/download/v#{version}/ejson-#{version}-aarch64-apple-darwin.tar.xz"
-      sha256 "b4dfbb2988a32f3fd731ced1f885233608c95d554e8f36e8065088f9d5fbb0f6"
+      sha256 "8ee65267ce482c2f68b310c278bdac3d4208beb9ef368b4a97ffae05cbf75373"
     end
     on_intel do
       url "https://github.com/runlevel5/ejson-rs/releases/download/v#{version}/ejson-#{version}-x86_64-apple-darwin.tar.xz"
-      sha256 "dea6c55b645463fe69d23502f248121feb4180b7620c5e958c40d847b77f1ca0"
+      sha256 "35f03f21b5e6fcdfcd24f63053102606fb57fdc9be793cf888e22d34bcdcc7d4"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/runlevel5/ejson-rs/releases/download/v#{version}/ejson-#{version}-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "f3384dea7622721c3fd6701a8c22f035e1f01d4738f1cf40cf2f05cb2c790e52"
+      sha256 "069c430779a4d7496fa4269be04b0dde64b60b4ddc11aea23d792ca14c353f0a"
     end
     on_intel do
       url "https://github.com/runlevel5/ejson-rs/releases/download/v#{version}/ejson-#{version}-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "2e117fe7c2d5f87111b6114b478b548f4581e81dbdb574c3a50a5d3b02fb7197"
+      sha256 "c8793bf092c2acb5e4ad43b112f8256d15a5dc340f6853f75138b2be6873a3a7"
     end
   end
 
